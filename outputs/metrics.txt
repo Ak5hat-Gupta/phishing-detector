@@ -1,0 +1,15 @@
+Test accuracy: 0.9950
+5-fold CV accuracy: 1.0000 (+/- 0.0000)
+
+              precision    recall  f1-score   support
+
+        Safe       0.99      1.00      1.00       100
+    Phishing       1.00      0.99      0.99       100
+
+    accuracy                           0.99       200
+   macro avg       1.00      0.99      0.99       200
+weighted avg       1.00      0.99      0.99       200
+
+Confusion matrix [[TN, FP], [FN, TP]]:
+[[100   0]
+ [  1  99]]
